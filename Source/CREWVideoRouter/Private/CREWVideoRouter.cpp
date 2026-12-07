@@ -18,4 +18,4 @@ void FCREWVideoModule::ShutdownModule()
 
 #undef LOCTEXT_NAMESPACE
 	
-IMPLEMENT_MODULE(FCREWVideoModule, CREWVideoModule)
+IMPLEMENT_MODULE(FCREWVideoModule, CREWVideoRouter)
